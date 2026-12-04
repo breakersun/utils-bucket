@@ -1,0 +1,38 @@
+{
+  "version": "26-12-04.334",
+  "description": "Remote Buddy for Windows — turn BLE voice remotes (G9N9N, Xiaomi) into a wireless voice-input mic and shortcut controller",
+  "homepage": "https://github.com/zfdang/remote-buddy-windows",
+  "license": "GPL-3.0-only",
+  "architecture": {
+    "64bit": {
+      "url": "https://github.com/zfdang/remote-buddy-windows/releases/download/v26-12-04.334/Remote_Buddy_Windows_v26-12-04.334_x64.zip",
+      "hash": "dc71ff94a30de146f2045d73611e93326e48d5454e444f476937e0b1f3109e28"
+    }
+  },
+  "bin": [
+    [
+      "RemoteBuddy.App.exe",
+      "remote-buddy"
+    ]
+  ],
+  "shortcuts": [
+    [
+      "RemoteBuddy.App.exe",
+      "Remote Buddy"
+    ]
+  ],
+  "checkver": {
+    "url": "https://api.github.com/repos/zfdang/remote-buddy-windows/releases/latest",
+    "regex": "Remote_Buddy_Windows_v([\\d.-]+)_x64\\.zip"
+  },
+  "autoupdate": {
+    "architecture": {
+      "64bit": {
+        "url": "https://github.com/zfdang/remote-buddy-windows/releases/download/v$version/Remote_Buddy_Windows_v$version_x64.zip",
+        "hash": {
+          "url": "$baseurl/SHA256SUMS.txt"
+        }
+      }
+    }
+  }
+}
