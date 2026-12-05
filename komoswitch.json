@@ -1,0 +1,27 @@
+{
+  "version": "0.2.1",
+  "description": "A lightweight native Windows 11 workspace switcher widget for komorebi that integrates directly into the taskbar",
+  "homepage": "https://github.com/tuasananh/komoswitch",
+  "license": "MIT",
+  "architecture": {
+    "64bit": {
+      "url": "https://github.com/tuasananh/komoswitch/releases/download/v0.2.1/komoswitch.exe",
+      "hash": "26cdf6ce0a760d63e7f0d3f7de8cc344cb19068d66de7cba5affd80f3689ac04"
+    }
+  },
+  "bin": "komoswitch.exe",
+  "shortcuts": [
+    [
+      "komoswitch.exe",
+      "Komoswitch"
+    ]
+  ],
+  "checkver": "github",
+  "autoupdate": {
+    "architecture": {
+      "64bit": {
+        "url": "https://github.com/tuasananh/komoswitch/releases/download/v$version/komoswitch.exe"
+      }
+    }
+  }
+}
