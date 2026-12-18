@@ -1,0 +1,36 @@
+{
+  "version": "0.9.1",
+  "description": "Open-source AI desktop agent for macOS, Windows, and Linux — control your computer by voice or text with ChatGPT, Gemini Live, OpenRouter, or local Ollama + Whisper",
+  "homepage": "https://github.com/saadkamal/opensky",
+  "license": "MIT",
+  "architecture": {
+    "64bit": {
+      "url": "https://github.com/saadkamal/opensky/releases/download/v0.9.1/Opensky-0.9.1-win-x64.zip",
+      "hash": "8d2b20475f7abf38118feb46eaa25265c5e3a46afce2259ac8ecc4daa111b0b6"
+    }
+  },
+  "bin": [
+    [
+      "Opensky.exe",
+      "opensky"
+    ]
+  ],
+  "shortcuts": [
+    [
+      "Opensky.exe",
+      "Opensky"
+    ]
+  ],
+  "checkver": "github",
+  "autoupdate": {
+    "architecture": {
+      "64bit": {
+        "url": "https://github.com/saadkamal/opensky/releases/download/v$version/Opensky-$version-win-x64.zip",
+        "hash": {
+          "url": "$baseurl/SHA256SUMS",
+          "regex": "$sha256\\s+$basename"
+        }
+      }
+    }
+  }
+}
